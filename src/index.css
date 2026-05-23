@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Montserrat Alternates", sans-serif;; 
+}
+
+@layer base{
+  h1{
+    @apply text-2xl;
+  }
+  h2 {
+    @apply text-xl;
+  }
+  *{
+    @apply select-none;
+  }
+}
+
+.c{
+  @apply container px-32;
+}
